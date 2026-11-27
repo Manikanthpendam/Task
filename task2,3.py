@@ -219,6 +219,7 @@ print(num.index(80))
 num = (80)
 print(num,type(num))
 
+
 '''Start with a tuple containing 70, 85, and 90. Create a new
     tuple with the first score corrected to 75 and the other
     scores in the same order. Display both tuples.'''
@@ -226,3 +227,5 @@ num = (70,85,90)
 new_num = (75,) + num[1:3]
 print(num)
 print(new_num)
+
+'''Create a tuple containing 80, 65, 90, and 75. Sort the scores'''
