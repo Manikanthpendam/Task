@@ -228,4 +228,3 @@ new_num = (75,) + num[1:3]
 print(num)
 print(new_num)
 
-'''Create a tuple containing 80, 65, 90, and 75. Sort the scores'''
