@@ -1,0 +1,3 @@
+Hello good morning
+Learn Python
+Python is easy

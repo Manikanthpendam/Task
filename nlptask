@@ -1,0 +1,130 @@
+1. What is NLP?
+
+NLP stands for Natural Language Processing. It is a branch of Artificial Intelligence that helps computers understand, interpret, and process human languages like English, Telugu, and Hindi.
+
+Examples:
+- ChatGPT understanding user questions.
+- Google Translate translating languages.
+- Spam email detection.
+- Sentiment analysis.
+- Voice assistants like Alexa and Siri.
+
+2. What are NLU and NLG?
+
+NLU (Natural Language Understanding):
+
+NLU helps computers understand the meaning and intention behind human language. It identifies what the user is trying to say.
+
+Example: If a user says, "Book a ticket to Hyderabad", NLU identifies the intention as booking a ticket and Hyderabad as the destination.
+
+NLG (Natural Language Generation):
+
+NLG helps computers generate meaningful sentences or responses based on the given information.
+
+Example: If a user asks about the weather, the system generates a response like "Today the weather is sunny."
+
+Difference:
+- NLU focuses on understanding human language.
+- NLG focuses on generating human language.
+3. What are Embeddings?
+Embeddings are numerical representations of words, sentences, or documents in the form of dense vectors. They help computers understand the meaning and relationships between words.
+
+For example, words like "King" and "Queen" may have similar embeddings because they are related in meaning.
+
+Embeddings are commonly used in ChatGPT, recommendation systems, semantic search, and RAG applications.
+
+4. What are Vectors?
+
+A vector is an ordered collection of numerical values that represents information in a mathematical form.
+
+For example:
+a = [10, 20, 30]
+
+Here, [10, 20, 30] is a vector.
+
+In NLP, vectors are used to represent words, sentences, and documents so that computers can process them mathematically.
+
+5. What is the difference between Embeddings and Vectors?
+
+A vector is a general collection of numerical values, whereas an embedding is a numerical representation of data that is designed to capture meaningful relationships.
+Vectors	Embeddings
+Collection of numerical values.	Numerical representation of words or other data.
+May or may not contain meaningful relationships.	Usually captures semantic or contextual relationships.
+Used in mathematics and machine learning.	Mainly used in NLP and other machine learning applications.
+
+
+6. Why are One-Hot Encoding and Label Encoding not recommended for converting text into vectors?
+
+One-Hot Encoding and Label Encoding are basic techniques used to convert categorical data into numerical values. However, they have some limitations when used for representing text in NLP.
+
+One-Hot Encoding:
+
+It represents each word using a vector containing 0s and 1s, where only one position contains 1.
+
+Example:
+Word	Vector
+Apple	[1, 0, 0]
+Banana	[0, 1, 0]
+Orange	[0, 0, 1]
+Limitations:
+- It creates large and sparse vectors when the vocabulary is very large.
+- It does not capture the meaning of words.
+- It cannot identify similarities between words.
+Label Encoding:
+
+It assigns a unique numerical value to each word.
+
+Example:
+Word	Label
+Apple	1
+Banana	2
+Orange	3
+Limitations:
+- It may create a false numerical order between words.
+- The assigned numbers do not represent the actual meaning of words.
+- It cannot capture semantic relationships.
+Therefore, techniques like Word2Vec, GloVe, and BERT embeddings are more useful when we want to capture the meaning and relationships between words.
+
+7. What is the difference between NER and POS?
+
+NER (Named Entity Recognition):
+
+NER is an NLP technique used to identify important named entities in a sentence, such as person names, locations, organizations, dates, and money values.
+
+Example:
+
+Sentence: "Manikanth works at Google in Hyderabad."
+Word	NER
+Manikanth	PERSON
+Google	ORGANIZATION
+Hyderabad	LOCATION
+POS (Part of Speech Tagging):
+
+POS is an NLP technique used to identify the grammatical category of each word in a sentence, such as noun, verb, adjective, adverb, and pronoun.
+
+Example:
+
+Sentence: "Manikanth plays cricket."
+Word	POS
+Manikanth	Noun
+plays	Verb
+cricket	Noun
+Difference:
+NER	POS
+Identifies named entities.	Identifies grammatical categories.
+Finds people, places, and organizations.	Finds nouns, verbs, adjectives, etc.
+Focuses on entity identification.	Focuses on grammatical structure.
+
+8. Implement Bag of Words (BOW)
+
+Bag of Words (BOW) is a text representation technique used in NLP to convert sentences or documents into numerical vectors based on the frequency of words.
+
+It mainly follows two steps:
+1. Creating a vocabulary containing all unique words.
+2. Counting how many times each word appears in each document.
+
+- First, we take two sentences as input.
+- Next, we convert all words into lowercase to avoid duplicate words due to different letter cases.
+- Then, we create a vocabulary containing only unique words.
+- Finally, we count the frequency of each vocabulary word in every document and create numerical vectors.
+The first sentence is represented as [1, 1, 1, 0, 0] and the second sentence is represented as [1, 1, 0, 1, 1].
